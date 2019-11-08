@@ -7,3 +7,4 @@
 3. [Mutation](https://github.com/beingtmk/nodejs-starter-kit/wiki/Mutation)
 4. [Form](https://github.com/beingtmk/nodejs-starter-kit/wiki/Form)
 5. [Managing props in React](https://github.com/beingtmk/nodejs-starter-kit/wiki/Managing-Props-in-React)
+[Functional Components vs Class Components](https://github.com/beingtmk/nodejs-starter-kit/wiki/Functional-Components-vs-Class-Componenets)
