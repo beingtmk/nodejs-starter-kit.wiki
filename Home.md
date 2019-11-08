@@ -6,3 +6,4 @@
 2. [Query](https://github.com/beingtmk/nodejs-starter-kit/wiki/Query)
 3. [Mutation](https://github.com/beingtmk/nodejs-starter-kit/wiki/Mutation)
 4. [Form](https://github.com/beingtmk/nodejs-starter-kit/wiki/Form)
+5. [Managing props in React](https://github.com/beingtmk/nodejs-starter-kit/wiki/Managing-Props-in-React)
