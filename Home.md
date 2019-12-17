@@ -11,11 +11,11 @@
 7. [Reponsive Layout]
 8. [Navigation Repository]
 
-[an ideal pull request]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/An-Ideal-Pull-Request)
-[query]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Query)
-[mutation]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Mutation)
-[form]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Form)
-[managing props in react]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Managing-Props-in-React)
-[functional components vs class components]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Functional-Components-vs-Class-Componenets)
-[reponsive layout]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Responsive-Layout)
-[navigation repository]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Navigating-Repo)
+[An Ideal Pull Request]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/An-Ideal-Pull-Request)
+[Query]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Query)
+[Mutation]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Mutation)
+[Form]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Form)
+[Managing props in react]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Managing-Props-in-React)
+[Functional Components vs Class Components]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Functional-Components-vs-Class-Componenets)
+[Reponsive Layout]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Responsive-Layout)
+[Navigation Repository]: (https://github.com/beingtmk/nodejs-starter-kit/wiki/Navigating-Repo)
