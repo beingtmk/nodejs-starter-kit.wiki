@@ -7,6 +7,10 @@
 * [Writing Code]
 * [Features and Modules]
 * [Importing Modules]
+* [Debugging]
+* [Docker]
+* [Project Structure]
+
 
 ## Modules
 
@@ -16,6 +20,7 @@
 ## Tools
 
 * [Command Line Interface]
+
 ## FAQ
 
 * [Frequently Asked Questions]
@@ -32,6 +37,8 @@
 [writing code]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Writing-Code
 [features and modules]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Features-and-Modules
 [importing modules]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Importing-Modules
+[Debugging]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Debugging
+[Docker]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Docker
 [project structure]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Project-Structure
 [stripe subscription]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Stripe-Subscription
 [mobile chat]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Mobile-Chat
