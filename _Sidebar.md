@@ -1,34 +1,33 @@
 ## General Documentation
 
-* [Getting Started]
-* [Yarn Scripts]
-* [Configuration]
-* [Deployment]
-* [Writing Code]
-* [Features and Modules]
-* [Importing Modules]
-* [Debugging]
-* [Docker]
-* [Project Structure]
-
+- [Getting Started]
+- [Yarn Scripts]
+- [Configuration]
+- [Deployment]
+- [Writing Code]
+- [Features and Modules]
+- [Importing Modules]
+- [Debugging]
+- [Docker]
+- [Project Structure]
 
 ## Modules
 
-* [Stripe Subscription]
-* [Mobile Chat]
+- [Stripe Subscription]
+- [Mobile Chat]
 
 ## Tools
 
-* [Command Line Interface]
+- [Command Line Interface]
 
 ## FAQ
 
-* [Frequently Asked Questions]
+- [Frequently Asked Questions]
 
 ## Archive (old sections)
 
-* [Features]
-* [Resolvers]
+- [Features]
+- [Resolvers]
 
 [getting started]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Getting-Started
 [yarn scripts]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Yarn-Scripts
@@ -37,8 +36,8 @@
 [writing code]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Writing-Code
 [features and modules]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Features-and-Modules
 [importing modules]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Importing-Modules
-[Debugging]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Debugging
-[Docker]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Docker
+[debugging]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Debugging
+[docker]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Docker
 [project structure]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Project-Structure
 [stripe subscription]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Stripe-Subscription
 [mobile chat]: https://github.com/beingtmk/nodejs-starter-kit/wiki/Mobile-Chat
