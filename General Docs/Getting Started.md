@@ -1,28 +1,28 @@
-# Getting Started with Apollo Universal Starter Kit
+# Getting Started with Nodejs Starter Kit
 
-In this section, you'll install Apollo Universal Starter Kit and run the project for web or mobile development.
+In this section, you'll install Nodejs Starter Kit and run the project for web or mobile development.
 
 Follow the links below to the installation sections you're interested in:
 
-1. [Installing and Running Apollo Universal Starter Kit](#installing-and-running-apollo-universal-starter-kit)
+1. [Installing and Running Nodejs Starter Kit](#installing-and-running-apollo-universal-starter-kit)
 2. [Running the Mobile App in Expo Client](#running-the-mobile-app-with-expo)
 3. [Running the Starter Kit in a Mobile Simulator](#running-the-starter-kit-in-a-mobile-simulator)
     * [Android Studio](#android-studio)
     * [Genymotion](#genymotion)
     * [Xcode](#xcode)
 
-## Installing and Running Apollo Universal Starter Kit
+## Installing and Running Nodejs Starter Kit
 
 1. Install Node.js 6.x or higher. Using Node.js 8.x is recommended.
 
-2. Clone the stable branch of Apollo Universal Starter Kit.
+2. Clone the stable branch of Nodejs Starter Kit.
 
 ```bash
 git clone -b stable https://github.com/sysgears/apollo-universal-starter-kit.git
 cd apollo-universal-starter-kit
 ```
 
-The stable branch contains only the approved and tested functionalities that were introduced in Apollo Universal Starter
+The stable branch contains only the approved and tested functionalities that were introduced in Nodejs Starter
 Kit. You may clone the master branch instead of the stable branch, but the application from master may not work
 consistently.
 
@@ -58,7 +58,7 @@ You can start changing the application code, and the changes will be applied imm
 can also open the app in multiple tabs and test it: Increase the counter or add a new post or comment, and you'll see
 that all opened tabs are updated simultaneously.
 
-**NOTE**: Apollo Universal Starter Kit provides React, Angular and Vue frontends.
+**NOTE**: Nodejs Starter Kit provides React, Angular and Vue frontends.
 
 To run Angular frontend execute:
 `yarn watch:android`
@@ -70,7 +70,7 @@ To run Vue frontend execute:
 
 1. Install the Expo Client app on [your Android] or [iOS device].
 
-2. Create data in the database (if you've already run Apollo Universal Starter Kit before, skip this step):
+2. Create data in the database (if you've already run Nodejs Starter Kit before, skip this step):
 
 ```bash
 yarn seed
@@ -120,7 +120,7 @@ export PATH="/home/username/Android/Sdk/platform-tools:$PATH"
 
 This line will add the `~/Android/Sdk/platform-tools/` directory into `PATH` and allow Expo (inside the starter kit) to
 use the `adb` instance from the Android SDK. Put simply, the Expo client will be automatically installed and run in the
-simulator when you run the Apollo Universal Starter Kit project for mobile.
+simulator when you run the Nodejs Starter Kit project for mobile.
 
 **NOTE**: use the username on you development computer instead of the `/username/` part in `PATH`, for example,
 `"/home/johndoe/Android/Sdk/platform-tools:$PATH"`.

@@ -1,9 +1,9 @@
 # Available Scripts
 
-Apollo Universal Starter Kit comes with a root `package.json` file that contains commands you can run for all the
+Nodejs Starter Kit comes with a root `package.json` file that contains commands you can run for all the
 packages &ndash; web, server, and mobile.
 
-You can run the scripts from the root of your Apollo Universal Starter Kit project:
+You can run the scripts from the root of your Nodejs Starter Kit project:
 
 ```bash
 # project root, typically apollo-universal-starter-kit
@@ -33,7 +33,7 @@ Removes the compiled production application files from the `packages/server/buil
 
 ### `yarn start`
 
-Runs the Apollo Universal Starter Kit application in production mode. The application will be open in your default
+Runs the Nodejs Starter Kit application in production mode. The application will be open in your default
 browser. The application code is minified and optimized to ensure the best performance.
 
 ### `yarn watch`
@@ -78,7 +78,7 @@ project for the web (the React application) and Android platforms.
 
 ### `yarn cli`
 
-Runs the Apollo Universal Starter Kit built-in command line interface (CLI). The CLI is currently used for scaffolding
+Runs the Nodejs Starter Kit built-in command line interface (CLI). The CLI is currently used for scaffolding
 and deleting Apollo Starter Kit modules. Consult the [CLI guide] for more information about `yarn cli`.
 
 ### `yarn stripe:setup`

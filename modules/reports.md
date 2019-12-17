@@ -1,6 +1,6 @@
-# Apollo Universal Starter Kit &ndash; Reports
+# Nodejs Starter Kit &ndash; Reports
 
-The module Reports in Apollo Universal Starter Kit implements the functionality to render, download, and print reports. 
+The module Reports in Nodejs Starter Kit implements the functionality to render, download, and print reports. 
 The following image demonstrates the client side of the Reports module:
 
 ![reports-module](https://user-images.githubusercontent.com/21691607/56416135-9d974b80-6298-11e9-9366-406d7abea460.png)

@@ -1,15 +1,15 @@
-# Apollo Universal Starter Kit Structure
+# Nodejs Starter Kit Structure
 
-In this guide, we walk you through the key aspects of Apollo Universal Starter Kit structure.
+In this guide, we walk you through the key aspects of Nodejs Starter Kit structure.
 
 ## Table of Contents
 
-* [Apollo Universal Starter Kit Packages](#apollo-universal-starter-kit-packages)
-* [Apollo Universal Starter Kit Modules](#apollo-universal-starter-kit-modules)
+* [Nodejs Starter Kit Packages](#apollo-universal-starter-kit-packages)
+* [Nodejs Starter Kit Modules](#apollo-universal-starter-kit-modules)
 
-## Apollo Universal Starter Kit Packages
+## Nodejs Starter Kit Packages
 
-The `packages` folder contains all the currently existing packages in Apollo Universal Starter Kit:
+The `packages` folder contains all the currently existing packages in Nodejs Starter Kit:
 
 ```
 packages
@@ -51,7 +51,7 @@ specific modules from `modules`. See the following files:
 
 Concerning the Scala application, you can find the imported modules in `packages/server-scala/src/main/scala/Main.scala`.
 
-## Apollo Universal Starter Kit Modules
+## Nodejs Starter Kit Modules
 
 The `modules` directory contains all the global starter kit modules such as Core, Authentication, Contact, i18n, 
 Reports, Payments, PageNotFound, and others. Most of them contain various implementations for specific technologies. 

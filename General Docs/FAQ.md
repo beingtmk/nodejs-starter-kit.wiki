@@ -1,8 +1,8 @@
-# Frequently Asked Questions about Apollo Universal Starter Kit
+# Frequently Asked Questions about Nodejs Starter Kit
 
 In this section, you'll find answers on the following frequently asked questions:
 
-* [How do I update my Apollo Universal Starter Kit project without forking the repository?](#how-do-i-update-my-apollo-universal-starter-kit-project-without-forking-the-repository)
+* [How do I update my Nodejs Starter Kit project without forking the repository?](#how-do-i-update-my-apollo-universal-starter-kit-project-without-forking-the-repository)
 * [How do I use a custom GraphQL backend?](#how-do-i-use-a-custom-graphql-back-end)
 * [How do I use a different database?](#how-do-i-use-a-different-database-instead-of-sqlite)
 * [How do I enable Facebook and Google OAuth?](#how-do-i-enable-facebook-and-google-oauth)
@@ -11,7 +11,7 @@ In this section, you'll find answers on the following frequently asked questions
 * [What extensions can I use when creating files in my project?](#what-extensions-can-i-use-when-creating-files-in-my-project)
 * [How do I always keep my Apollo Starter Kit project up-to-date?](#how-do-i-always-keep-my-apollo-starter-kit-project-up-to-date)
 
-## How do I update my Apollo Universal Starter Kit project without forking the repository?
+## How do I update my Nodejs Starter Kit project without forking the repository?
 
 Follow the steps below to create an Apollo Starter Kit project and updating the fork:
 
@@ -53,14 +53,14 @@ You can also turn off SSR if you don't use the starter kit back end. Set the env
 
 To disable Server Side Rendering (SSR), change set environment variable `SSR` to `false` or edit root `build.config.js`
 
-More information: [Server Side Rendering with Apollo Universal Starter Kit].
+More information: [Server Side Rendering with Nodejs Starter Kit].
 
 ## How do I use a different database instead of SQLite?
 
 You can almost all relational database management systems that use SQL and are supported by [Knex] such as PostgreSQL,
 MySQL, MSSQL, MariaDB, SQLite3, and Oracle.
 
-Apollo Universal Starter Kit is database-agnostic. You can any other databases if they support a JavaScript client
+Nodejs Starter Kit is database-agnostic. You can any other databases if they support a JavaScript client
 provided by Knex. This way you can create a simple connector and export it normally in place of the Knex connector.
 
 Reference: [#525](https://github.com/sysgears/apollo-universal-starter-kit/issues/525)
@@ -120,7 +120,7 @@ webpackConfig: {
 
 ## What extensions can I use when creating files in my project?
 
-Apollo Universal Starter Kit suggests that you use the following extensions when creating your modules:
+Nodejs Starter Kit suggests that you use the following extensions when creating your modules:
 
 | Platform | Directory        | Possible extensions for application files |
 | -------- | ---------------- | ----------------------------------------- |
@@ -146,13 +146,13 @@ For example, here's how the files may be called for the Storage module:
 * `storage.android.tsx` for the custom logic for the Android platform
 * `storage.ios.tsx` for the custom logic for the iOS platform
 
-Apollo Universal Starter Kit uses Webpack to build the code for all the platforms &ndash; server, web, Android, and iOS.
+Nodejs Starter Kit uses Webpack to build the code for all the platforms &ndash; server, web, Android, and iOS.
 The starter kit uses the [`resolve.extensions`] Webpack property to understand which files should be used for generating
 a specific platform bundle when there are several files with the same name but different extensions.
 
 ## How do I always keep my Apollo Starter Kit project up-to-date?
 
-The best way for keeping your Apollo Universal Starter Kit project always up-to-date is to configure a remote repository
+The best way for keeping your Nodejs Starter Kit project always up-to-date is to configure a remote repository
 that points to the upstream of the original repository.
 
 You can consult [Configuring a Remote for a Fork] documentation on GitHub. Using this feature, you can easily pull in
@@ -163,6 +163,6 @@ amount of merge conflicts to a minimum.
 
 [knex]: https://knexjs.org/
 [`resolve.extensions`]: https://webpack.js.org/configuration/resolve/#resolve-extensions
-[server side rendering with apollo universal starter kit]: /docs/Configuration.md#server-side-rendering
+[server side rendering with Nodejs starter kit]: /docs/Configuration.md#server-side-rendering
 [configuring a remote for a fork]: https://help.github.com/articles/configuring-a-remote-for-a-fork/
 [syncing a fork]: https://help.github.com/articles/syncing-a-fork/

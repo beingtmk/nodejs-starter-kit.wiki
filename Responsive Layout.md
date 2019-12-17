@@ -12,7 +12,7 @@ import Grid from "hedron";
 const App = () => (
   <Grid.Provider
     padding="20px"
-    breakpoints={{ sm: "-500", md: "501-750", lg: "+750" }}
+    breakpoints={{ sm: "-500", md: "501-768", lg: "+769" }}
   >
     <Grid.Bounds direction="vertical">
       <Grid.Box sm={{ hidden: true }}>
@@ -55,7 +55,7 @@ Use the below names for basic breakpoints/bounds whenever necessary and name app
 
 ```js
  <Grid.Provider
-    breakpoints={{ mobile: "-500", tablet: "501-750", wide: "+750" }}
+    breakpoints={{ mobile: "-500", tablet: "501-768", wide: "+769" }}
 />
 ```
 

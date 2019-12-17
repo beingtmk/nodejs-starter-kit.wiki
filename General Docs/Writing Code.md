@@ -1,4 +1,4 @@
-# Writing Code for Your Apollo Universal Starter Kit Project
+# Writing Code for Your Nodejs Starter Kit Project
 
 ## Configuring Your IDE or a Text Editor
 
@@ -12,7 +12,7 @@ The starter kit provides full support for modules written in JavaScript (both ES
 can freely mix the languages and write modules (and even parts of modules) in ES6, ES7, and TypeScript at the same time. 
 
 When writing TypeScript modules, however, you may face various pitfalls. A general discussion about TypeScript pitfalls 
-will be handled in the [Apollo Universal Starter Kit issues section]. The recipes from discussion will be added into the 
+will be handled in the [Nodejs Starter Kit issues section]. The recipes from discussion will be added into the 
 [Recipes for Common TypeScript Pitfalls](#recipes-for-common-typescript-pitfalls) section.
 
 ### Recipes for Common TypeScript Pitfalls
@@ -41,7 +41,7 @@ stateless component into a stateful JSX component.
 * TSLint complains that a module is missing, though the module is presented in `peerDependencies`. 
 
 TSLint checks `dependencies` and _either_ `peerDependencies` _or_ `devDependencies`, not both! This is why TSLint may
-complain that a module is missing. For Apollo Universal Starter Kit, we've configured TSLint to look into 
+complain that a module is missing. For Nodejs Starter Kit, we've configured TSLint to look into 
 `dependencies`, `devDependencies`, and `optionalDependencies` when resolving modules. 
 
 You can work around this issue by switching from using `peerDependencies` in `package.json` to `optionalDependencies`. 
@@ -64,4 +64,4 @@ need to write custom logic for Android or iOS, use `.android.jsx` or `.ios.jsx` 
 
 [eslint]: https://eslint.org/
 [tslint]: https://palantir.github.io/tslint/
-[apollo universal starter kit issues section]: https://github.com/sysgears/apollo-universal-starter-kit/issues/785
+[Nodejs starter kit issues section]: https://github.com/sysgears/apollo-universal-starter-kit/issues/785

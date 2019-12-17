@@ -1,4 +1,4 @@
-# Debugging code of Apollo Universal Starter Kit
+# Debugging code of Nodejs Starter Kit
 
 ## Debugging NodeJS backend server
 

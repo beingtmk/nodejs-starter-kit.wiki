@@ -1,6 +1,6 @@
-# Apollo Universal Starter Kit &ndash; Mobile Chat
+# Nodejs Starter Kit &ndash; Mobile Chat
 
-Apollo Universal Starter Kit comes with the mobile chat module, which you can use as a starting point for creating a
+Nodejs Starter Kit comes with the mobile chat module, which you can use as a starting point for creating a
 mobile chat in your React Native app. The mobile chat implementation in the starter kit is based on
 [React Native Gifted Chat].
 
@@ -9,12 +9,12 @@ and `packages/client/src/modules/chat` directories respectively.
 
 ## Getting Started
 
-To be able to use the mobile chat, you need to run Apollo Universal Starter Kit on a mobile device.
+To be able to use the mobile chat, you need to run Nodejs Starter Kit on a mobile device.
 
 You can run the project in Android Studio or Xcode, or you can install Expo Client on your [Android] or [iOS] device and
 scan the QR codes that will be provided in the terminal.
 
-To run Apollo Universal Starter Kit with the mobile chat, follow the steps below:
+To run Nodejs Starter Kit with the mobile chat, follow the steps below:
 
 1. Clone the repository and enter the project root directory:
 
@@ -70,7 +70,7 @@ to run `yarn migrate` from the `packages/server/` directory instead of `yarn see
 6. Scan the QR code(s) that will be shown in the terminal with your Android or iOS device (or both).
 
 7. In the mobile app, tap on the **Menu** icon. In the menu, tap **Chat** and start sending your messages. To start a
-dialog in the mobile chat, you can run the Apollo Universal Starter Kit project on the other device.
+dialog in the mobile chat, you can run the Nodejs Starter Kit project on the other device.
 
 ## Available Features
 
@@ -98,7 +98,7 @@ change or delete the messages sent by a _logged-in_ user from the same device.
 The mobile app uses the Universally Unique Identifier to differentiate which messages are sent by a non-authenticated
 user.
 
-You can test this functionality with the following demo users in Apollo Universal Starter Kit:
+You can test this functionality with the following demo users in Nodejs Starter Kit:
 
 * username `admin@example.com` and password `admin123`, or
 * username `user@example.com` and password `user1234`
@@ -132,7 +132,7 @@ shown.
 
 ### How Images Are Stored by the App
 
-The images sent via the mobile chat are stored as _plain files_ in the Apollo Universal Starter Kit project in the
+The images sent via the mobile chat are stored as _plain files_ in the Nodejs Starter Kit project in the
 directory `packages/server/public/`. You can change the directory for images in the `config/chat.js` configuration file.
 
 ## Mobile Chat Configurations
@@ -157,7 +157,7 @@ chat configurations for your Apollo Starter Kit-based project:
 
 ## Deploying a Mobile App with Chat
 
-To deploy the Apollo Universal Starter Kit mobile app with chat, consult the [Deployment] section.
+To deploy the Nodejs Starter Kit mobile app with chat, consult the [Deployment] section.
 
 [react native gifted chat]: https://github.com/FaridSafi/react-native-gifted-chat
 [android]: https://play.google.com/store/apps/details?id=host.exp.exponent&hl=en_US

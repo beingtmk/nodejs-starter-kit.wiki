@@ -1,6 +1,6 @@
-# Apollo Universal Starter Kit Payments Module with Stripe
+# Nodejs Starter Kit Payments Module with Stripe
 
-The Apollo Universal Starter Kit payments module is a great starting point when you want to charge users for access to
+The Nodejs Starter Kit payments module is a great starting point when you want to charge users for access to
 paid features or services available through your application. With the starter kit payments module, you can develop the
 _recurring billing_ functionality more rapidly than if you would have started from scratch.
 
@@ -61,12 +61,12 @@ configured in the `config/stripe/subscription.js` file.
 yarn seed && yarn watch
 ```
 
-**NOTE**: If you're already using Apollo Universal Starter Kit, we recommend that you run `yarn migrate` instead of
+**NOTE**: If you're already using Nodejs Starter Kit, we recommend that you run `yarn migrate` instead of
 `yarn seed`. Otherwise, the data that's already stored in the database will be overwritten.
 
 7. Sign in to the application with the email `user@example.com` and password `user1234`.
 
-(Apollo Universal Starter Kit provides two demo users; their login details can be found on the `/login` page in the
+(Nodejs Starter Kit provides two demo users; their login details can be found on the `/login` page in the
 application. You can also create a new user to subscribe.)
 
 8. Visit the `/subscriber-page` page and subscribe. The subscription page provides a few test credit cards that you can
@@ -77,10 +77,10 @@ is available on the `/profile` page.
 
 ## Implemented Stripe Subscription Features
 
-The payments module in Apollo Universal Starter Kit provides a few features to help you build your specific payments
+The payments module in Nodejs Starter Kit provides a few features to help you build your specific payments
 functionality upon them for your particular application.
 
-Currently, Apollo Universal Starter Kit includes the following payments features:
+Currently, Nodejs Starter Kit includes the following payments features:
 
 * Subscription cancellation
 * A default monthly subscription plan
@@ -99,7 +99,7 @@ The Apollo Starter Kit payments module uses our custom webhook middleware for Ex
 to notify users about any changes to their subscription. You can have a look at the `stripe/subscription/webhook.ts`
 file for the code that manages requests and notifies users about subscription changes.
 
-Currently, Apollo Universal Starter Kit supports two Stripe events:
+Currently, Nodejs Starter Kit supports two Stripe events:
 
 * `customer.subscription.deleted`. If the user exists in the database, then the application deletes the [source] from
 Stripe and updates the database. After that, an email is sent to the user to confirm the cancellation.

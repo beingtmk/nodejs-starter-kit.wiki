@@ -1,6 +1,6 @@
-# Apollo Universal Starter Kit CLI
+# Nodejs Starter Kit CLI
 
-We encourage you to modularize your Apollo Universal Starter Kit-based applications. It's best to design each
+We encourage you to modularize your Nodejs Starter Kit-based applications. It's best to design each
 application module as a decoupled chunk of functionality to make sure that deleting this module won't affect the other 
 parts of the application.
 
@@ -59,7 +59,7 @@ Done in 0.94s.
 
 ## Choosing Technology Stacks with `choosestack`
 
-Apollo Universal Starter Kit has a few different stacks allowing you to choose the best technologies for your concrete
+Nodejs Starter Kit has a few different stacks allowing you to choose the best technologies for your concrete
 project. When you clone the starter kit with Git, you can remove the unnecessary stacks.
  
 You can use the CLI to choose the stacks you want to keep; all others will be removed completely. 
@@ -187,7 +187,7 @@ Deleting server files…
 Done in 3.89s.
 ```
 
-You can use this command to delete any standard module that Apollo Universal Starter Kit comes with.
+You can use this command to delete any standard module that Nodejs Starter Kit comes with.
 
 ## Creating CRUD Modules with `addcrud`
 
@@ -246,7 +246,7 @@ The `addcrud` command also adds a migration and a seed in the `packages/server/s
 
 To test the modules generated with `addcrud`:
 
-1. Run the Apollo Universal Starter Kit project with `yarn watch`
+1. Run the Nodejs Starter Kit project with `yarn watch`
 2. Follow to the [GraphiQL page]
 3. Run your queries and mutations for the generated entity
 

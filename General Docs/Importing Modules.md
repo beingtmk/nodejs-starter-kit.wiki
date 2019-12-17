@@ -1,6 +1,6 @@
-# Importing Modules with Apollo Universal Starter Kit
+# Importing Modules with Nodejs Starter Kit
 
-In this guide, we explain how you can import modules with Apollo Universal Starter Kit.
+In this guide, we explain how you can import modules with Nodejs Starter Kit.
 
 ## Table of Contents
 
@@ -10,7 +10,7 @@ In this guide, we explain how you can import modules with Apollo Universal Start
 
 ## Importing Custom Modules
 
-Apollo Universal Starter Kit is a Yarn Workspaces project. You can read about workspaces in the [Yarn documentation]. 
+Nodejs Starter Kit is a Yarn Workspaces project. You can read about workspaces in the [Yarn documentation]. 
 For now, we focus on how to import modules in our starter kit.
 
 We recommend using **absolute imports** rather than relative paths. For example, in `styles.less` (located in your 
@@ -22,7 +22,7 @@ custom module) you need to import the basic styles from another module the follo
 
 ## Importing Assets
 
-Apollo Universal Starter Kit is a webpack-based project, so it follows the general approach to importing assets &mdash; 
+Nodejs Starter Kit is a webpack-based project, so it follows the general approach to importing assets &mdash; 
 [webpack dependency management]. You can look up the module `modules/favicon` to see how assets are imported. 
 
 As you can see in the code sample below, the project imports all the assets from the `modules/favicon/common/assets`
@@ -40,7 +40,7 @@ req.keys().map(req);
 
 ## Installing and Importing Dependencies
 
-When installing dependencies for Apollo Universal Starter Kit, **use Yarn**. Once you have a dependency installed, you 
+When installing dependencies for Nodejs Starter Kit, **use Yarn**. Once you have a dependency installed, you 
 can use it by importing necessary classes or components with ES6 `import`.
 
 [yarn documentation]: https://yarnpkg.com/lang/en/docs/workspaces/

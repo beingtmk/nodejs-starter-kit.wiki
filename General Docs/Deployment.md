@@ -1,8 +1,8 @@
-# Deployment with Apollo Universal Starter Kit
+# Deployment with Nodejs Starter Kit
 
 ## Deploying to Linux Running on Node.js
 
-1. Clone the latest stable branch of Apollo Universal Starter Kit and `cd` into the project folder:
+1. Clone the latest stable branch of Nodejs Starter Kit and `cd` into the project folder:
 
 ```bash
 git clone -b stable https://github.com/sysgears/apollo-universal-starter-kit.git
@@ -117,7 +117,7 @@ three variables in Heroku Dashboard:
 | EXP_USERNAME    | your_expo_account_username |
 | EXP_PASSWORD    | your_expo_account_password |
 
-**NOTE**: To register new users, configure your SMTP server. By default, Apollo Universal Starter Kit uses [Ethereal]
+**NOTE**: To register new users, configure your SMTP server. By default, Nodejs Starter Kit uses [Ethereal]
 for the fake SMTP server, but you shouldn't use Ethereal for production application because the registration emails with
 the validation link will be sent to Ethereal, _not_ to the real users.
 

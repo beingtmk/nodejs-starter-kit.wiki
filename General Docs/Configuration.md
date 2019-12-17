@@ -1,6 +1,6 @@
-# Apollo Universal Starter Kit Configurations
+# Nodejs Starter Kit Configurations
 
-This section contains information about Apollo Universal Starter Kit configurations. You can follow to various sections
+This section contains information about Nodejs Starter Kit configurations. You can follow to various sections
 by clicking the links below:
 
 * [General Information](#general-information)
@@ -20,7 +20,7 @@ by clicking the links below:
 
 ## General Information
 
-The main configuration file in Apollo Universal Starter Kit is called `settings.js` and it's stored in the root of the
+The main configuration file in Nodejs Starter Kit is called `settings.js` and it's stored in the root of the
 project. This file doesn't contain any project properties but _imports_ the configuration files from the `config`
 folder. The starter kit modules use `settings.js` to get the necessary values specified in the `config/*.js` files.
 
@@ -30,7 +30,7 @@ The flow looks similar to this:
 config/*.js => settings.js => ApplicationFile.js
 ```
 
-If you wish to add specific configurations to your Apollo Universal Starter Kit project, we recommend creating the
+If you wish to add specific configurations to your Nodejs Starter Kit project, we recommend creating the
 configuration file under the `config` folder. Then, you can import the settings in your concrete module as shown in the
 example below:
 
@@ -43,7 +43,7 @@ import settings from '../../../../../settings';
 
 ## Apollo Engine
 
-Apollo Universal Starter Kit uses [Apollo Engine] and stores the Engine configurations in the `config/engine.js` file.
+Nodejs Starter Kit uses [Apollo Engine] and stores the Engine configurations in the `config/engine.js` file.
 
 | Property | Type   | Description                                                  |
 | -------- | ------ | ------------------------------------------------------------ |
@@ -87,15 +87,15 @@ You can learn more about `stackFragmentFormat` in the following documents:
 
 ## Build Configuration
 
-Apollo Universal Starter Kit contains build-time settings in a  `build.config.js`. These files are located in `packages/*/build.config.js` plus global build-time settings are located in `<monorepoRoot>/build.config.js`. These files are evaluated during build-phase. They typically give precedence to environment variables and if those are not set use default values.
+Nodejs Starter Kit contains build-time settings in a  `build.config.js`. These files are located in `packages/*/build.config.js` plus global build-time settings are located in `<monorepoRoot>/build.config.js`. These files are evaluated during build-phase. They typically give precedence to environment variables and if those are not set use default values.
 
 ## Built-In UI Libraries
 
-Apollo Universal Starter Kit uses various UI libraries for the three clients.
+Nodejs Starter Kit uses various UI libraries for the three clients.
 
 With React, you can use either [Twitter Bootstrap] or [Ant Design]. For the React Native mobile app, you can use [NativeBase]. The Angular app comes with Angular Material, and the Vue client also uses Bootstrap.
 
-By default, Apollo Universal Starter Kit enables Twitter Bootstrap for the React and Vue clients and NativeBase for the
+By default, Nodejs Starter Kit enables Twitter Bootstrap for the React and Vue clients and NativeBase for the
 mobile app. Angular uses the Material library.
 
 You can enable Ant Design styles for React by changing the module `look` exports:
@@ -110,7 +110,7 @@ export * from './ui-antd';
 
 ## Database
 
-Apollo Universal Starter Kit supports SQL databases (the commonest examples are PostgreSQL, MySQL, and SQLite; the
+Nodejs Starter Kit supports SQL databases (the commonest examples are PostgreSQL, MySQL, and SQLite; the
 latter is used by default by the starter kit). The database configurations are located in the `config/db.js` file.
 
 To be able to use PostgreSQL or MySQL, you only need to add necessary environment variables to `config/db.js` file.
@@ -155,7 +155,7 @@ For MySQL:
 
 ## Internationalization
 
-The internationalization configurations are stored in the `config/i18n.js` file. Apollo Universal Starter Kit uses the
+The internationalization configurations are stored in the `config/i18n.js` file. Nodejs Starter Kit uses the
 i18next library to implement internationalization for all the platforms &ndash; client, server, and mobile.
 
 | Property         | Type          | Description                                                              |
@@ -171,7 +171,7 @@ information. The `cookie` property is used by [i18next-express-middleware].
 
 ## Mailer
 
-Apollo Universal Starter Kit uses [Nodemailer] to provide the emailing functionality. The Nodemailer configurations are
+Nodejs Starter Kit uses [Nodemailer] to provide the emailing functionality. The Nodemailer configurations are
 stored in the `config/mailer.js` file.
 
 To make the mailer module work, you need to specify these data in `packages/server/.env`:
@@ -210,10 +210,10 @@ To configure the mobile chat module, follow to the dedicated section:
 
 ## Pagination
 
-You can change the pagination settings in the `config/pagination.js` file. Apollo Universal Starter Kit lets you
+You can change the pagination settings in the `config/pagination.js` file. Nodejs Starter Kit lets you
 configure pagination for the client-side application and for the mobile app separately.
 
-Apollo Universal Starter Kit implements the relay- and cursor-based pagination types:
+Nodejs Starter Kit implements the relay- and cursor-based pagination types:
 
 * The relay pagination provides the **Load More** button. By clicking **Load More**, the user tell the application to
 load a number of the new items asynchronously and show them in the same page.
@@ -259,7 +259,7 @@ export default {
 
 ## Server Side Rendering
 
-Apollo Universal Starter Kit supports Server Side Rendering (SSR), and this features is enabled by default for both
+Nodejs Starter Kit supports Server Side Rendering (SSR), and this features is enabled by default for both
 Express server application and React client app.
 
 **NOTE**: SSR is disabled by default for the **Angular application** in `packages/client-angular` because the current
@@ -306,7 +306,7 @@ generated when you upload a file to the server.
 
 ## User Authentication
 
-You can configure authentication for your Apollo Universal Starter Kit-based application in the `config/user.js` file.
+You can configure authentication for your Nodejs Starter Kit-based application in the `config/user.js` file.
 
 ### `secret`
 
@@ -331,7 +331,7 @@ the social authentication properties for Facebook, GitHub, LinkedIn, and Google.
 
 #### `access`
 
-Configures the authentication methods. By default, Apollo Universal Starter Kit uses both JSON Web Token and
+Configures the authentication methods. By default, Nodejs Starter Kit uses both JSON Web Token and
 session-based authentication mechanisms.
 
 **Usage Example**
