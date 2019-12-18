@@ -4,7 +4,7 @@
 
 Define the Query in the schema.graphql with properly defined input (if any and which can be an Object Entity or single attribute like string, number, etc), and the Entity ( object, number, string, boolean, etc) that needs to be returned.
 
-```
+```js
 exampleQuery(input: ExampleQueryInput): ReturnEntity
 ```
 
@@ -12,7 +12,7 @@ exampleQuery(input: ExampleQueryInput): ReturnEntity
 - `ExampleQueryInput` is the input type which can be anything from string to boolean or number or even user-defined object.
 - Suppose it is an user defined object, we need to define it in the same file as follows:
 
-```
+```js
 input ExampleQueryInput {
   inputA: inputAtype!
   inputB: inputBtype
@@ -25,7 +25,7 @@ input ExampleQueryInput {
 - `ReturnEntity` can be anything like string, boolean, number, user-defined object, array, etc.
   Suppose it is user-defined, it first needs to defined as follows:
 
-```
+```js
 type ReturnEntity {
   inputA: inputAtype!
   inputB: inputBtype
@@ -42,7 +42,7 @@ type ReturnEntity {
 
 Now the functioning of the query needs to defined in the resolver.ts(/.js) under the Query keyword/object with the same name as the one defined in the schema.graphql.
 
-```
+```js
 async exampleQuery(obj: any, { input }: any, context: any)
 {
    // some logic checks and function calls defined in sql.ts(/.ts) of that module for database actions

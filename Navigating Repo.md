@@ -14,9 +14,9 @@ This folder consists -
 - File `index.native.jsx`
   - The is where the routes for the native app are declared.
 - Folder `containers`
-  - The routes declared in `index.jsx` file points to some file, those are stored in containers, this files is where you include the data importing code i.e, the code for declaring queries, mutation & subscription should be done here.
+  - The routes declared in `index.jsx` file points to some file, those files are stored in containers, this file contains part of the component where it communicates with the server.
 - Folder `components`
-  - The files that are present in `containers` point to the files present in this file, this is where you write the react code for the component.
+  - The files that are present in `containers` point to the files present in this file, these file contain the styling and layout part of the component.
 - Folder `graphql`
   - This is the folder that contains all the `.graphql` files which store the corresponding structure required for a api request.
 - Folder `locals`
